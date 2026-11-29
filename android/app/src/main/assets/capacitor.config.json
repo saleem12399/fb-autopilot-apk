@@ -1,0 +1,10 @@
+{
+	"appId": "com.saleem.fbautopilot",
+	"appName": "FB AutoPilot",
+	"server": {
+		"allowNavigation": [
+			"facebook-automation-agent-two.vercel.app"
+		]
+	},
+	"webDir": "www"
+}
